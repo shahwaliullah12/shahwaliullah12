@@ -1,4 +1,4 @@
-# Hi, I'm Shah Waliullah 
+# Hi, I'm Waliullah Shah
 
  MSc Data Science — University of Naples Federico II 🇮🇹
  B.Tech CS — MANIT Bhopal 🇮🇳 (ICCR Gov. of India Scholarship)
@@ -8,7 +8,7 @@
 
 ---
 
-## 🛠 Tech Stack
+##  Tech Stack
 
 **ML/AI:** Python · TensorFlow · PyTorch · Scikit-learn · XGBoost · SHAP
 **Web:** React · Next.js · Node.js · TypeScript
